@@ -1,0 +1,6 @@
+out/
+*.class
+rapor.txt
+
+.idea/
+*.iml
