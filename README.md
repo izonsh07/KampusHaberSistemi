@@ -46,3 +46,7 @@ Proje beş öğrenciye göre ayrıştırılmıştır:
 5. Öğrenci 5: Servisler, dosya işlemleri ve konsol uygulaması
 
 Detaylı görev, rapor ve liderlik dağılımı için [EKIP_GOREV_DAGITIMI.md](EKIP_GOREV_DAGITIMI.md) dosyasına bakınız.
+
+## Katkıda Bulunanlar
+
+Katkıda bulunan ekip üyelerinin GitHub profilleri ve pull request bağlantıları için [CONTRIBUTORS.md](CONTRIBUTORS.md) dosyasına bakınız.
